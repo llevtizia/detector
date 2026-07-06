@@ -4,10 +4,5 @@
 cd detector
 python3 -m venv venv
 .\venv\Scripts\activate
-```
-
-:
-
-```bash
-deactivate  
+deactivate # to quit 
 ```
